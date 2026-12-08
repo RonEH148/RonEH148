@@ -1,27 +1,56 @@
+<div align="center">
+
 # Hi, I'm Hrishabh 👋
 
-B.Tech graduate in Computer Science, aiming for an apprenticeship as **Fachinformatiker für Systemintegration** (IT systems integration) in Germany, starting 2027.
+**B.Tech in Computer Science · future Fachinformatiker für Systemintegration (from 2027)**
 
-I like setting up and fixing things: networks, servers, hardware, and Android devices on the TV and phone. This is where I keep the apps I build and maintain.
+I like setting up and fixing things: networks, servers, hardware and Android devices.<br>
+Here I build and maintain my own Android apps, from source to signed release.
 
-## Projects
-Each app has its own repository. The newest APK is always on that repository's **Releases** page.
+![German](https://img.shields.io/badge/Deutsch-B2-000000?style=flat-square&labelColor=DD0000&color=FFCE00)
+![English](https://img.shields.io/badge/English-IELTS_7.0-1f6feb?style=flat-square)
+![Hindi](https://img.shields.io/badge/Hindi-native-ff9933?style=flat-square)
 
-| Project | What it is | Download |
-|---|---|---|
-| [Lehre](https://github.com/RonEH148/Lehre) | Offline German trainer (A1–C1): course, endless generated practice, telc writing, daily plan with reminders | [Releases](https://github.com/RonEH148/Lehre/releases/latest) |
-| [Gamma Player](https://github.com/RonEH148/Gamma-Player) | Video player for TV and tablet (based on Just Player) | [Releases](https://github.com/RonEH148/Gamma-Player/releases/latest) |
-| [Lumen](https://github.com/RonEH148/Lumen-Browser) | Web browser for Android TV (based on TV Bro): ad and pop-up blocking, video player, error pages, dark mode | [Releases](https://github.com/RonEH148/Lumen-Browser/releases/latest) |
-| [Wisp](https://github.com/RonEH148/Wisp-Browser) | Lightweight, private phone version of Lumen | [Releases](https://github.com/RonEH148/Wisp-Browser/releases/latest) |
-| [LeanKeyboard Plus](https://github.com/RonEH148/Leankeyboard-Plus) | On-screen keyboard for Android TV with its own update channel | [Releases](https://github.com/RonEH148/Leankeyboard-Plus/releases/latest) |
+</div>
 
-All APKs are built and signed with GitHub Actions.
+---
 
-## Skills
-- **Networks & hardware:** router and Wi-Fi setup (FRITZ!Box), smart-home devices, diagnosing and repairing laptops and hard drives
-- **Servers:** in my bachelor project *SCOHA* (2019) I set up and ran the server and trained the machine-learning models that processed text sent from a mobile app
-- **Build & release:** Gradle, GitHub Actions, Android release signing, in-app update channels
-- **Basics:** operating systems, computer networks, databases, programming (Kotlin, Java)
+## 📱 My apps
 
-## Languages
-German (B2, written exam passed) · English (fluent, IELTS 7.0) · Hindi (native)
+Every app has its own repository. The newest APK is always on its **Releases** page, and each app can also update itself.
+
+| | App | What it does | Latest |
+|:--:|---|---|---|
+| 🇩🇪 | **[Lehre](https://github.com/RonEH148/Lehre)** | Offline German trainer (A1–C1): full course, endless generated practice, telc writing checks, daily plan with reminders | [![Lehre](https://img.shields.io/github/v/release/RonEH148/Lehre?label=&style=flat-square&color=1f8a4c)](https://github.com/RonEH148/Lehre/releases/latest) |
+| 🎬 | **[Gamma Player](https://github.com/RonEH148/Gamma-Player)** | Video player for Android TV and tablet, based on Just Player | [![Gamma Player](https://img.shields.io/github/v/release/RonEH148/Gamma-Player?label=&style=flat-square&color=1f8a4c)](https://github.com/RonEH148/Gamma-Player/releases/latest) |
+| 📺 | **[Lumen](https://github.com/RonEH148/Lumen-Browser)** | Web browser for Android TV, based on TV Bro: ad and pop-up blocking, video player, error pages, dark mode | [![Lumen](https://img.shields.io/github/v/release/RonEH148/Lumen-Browser?label=&style=flat-square&color=1f8a4c)](https://github.com/RonEH148/Lumen-Browser/releases/latest) |
+| 📱 | **[Wisp](https://github.com/RonEH148/Wisp-Browser)** | Lightweight, private phone browser: the phone version of Lumen | [![Wisp](https://img.shields.io/github/v/release/RonEH148/Wisp-Browser?label=&style=flat-square&color=1f8a4c)](https://github.com/RonEH148/Wisp-Browser/releases/latest) |
+| ⌨️ | **[LeanKeyboard Plus](https://github.com/RonEH148/Leankeyboard-Plus)** | On-screen keyboard for Android TV with its own update channel | [![LeanKeyboard Plus](https://img.shields.io/github/v/release/RonEH148/Leankeyboard-Plus?label=&style=flat-square&color=1f8a4c)](https://github.com/RonEH148/Leankeyboard-Plus/releases/latest) |
+
+All APKs are built and signed automatically with GitHub Actions.
+
+---
+
+## 🛠️ What I work with
+
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Plex](https://img.shields.io/badge/Plex-EBAF00?style=flat-square&logo=plex&logoColor=black)
+![Networking](https://img.shields.io/badge/Networking-555555?style=flat-square&logo=cisco&logoColor=white)
+
+- **🌐 Networks & hardware:** router and Wi-Fi setup (FRITZ!Box), smart-home devices, diagnosing and repairing laptops and hard drives
+- **🖥️ Servers:** my own home server (an old laptop I repaired) running Ubuntu with Plex and SMB file shares. In my bachelor project *SCOHA* (2019) I set up and ran the server and trained the machine-learning models that processed text sent from a mobile app
+- **🚀 Build & release:** Gradle, GitHub Actions, Android release signing, in-app update channels
+- **📚 Basics:** operating systems, computer networks, databases, programming (Kotlin, Java)
+
+---
+
+<div align="center">
+
+📍 Currently: learning German for the telc B2 exam and applying for an Ausbildung in Germany
+
+</div>
