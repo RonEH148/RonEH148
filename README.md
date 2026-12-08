@@ -53,7 +53,7 @@ All APKs are built and signed automatically with GitHub Actions.
 
 **🔧 Hardware & electronics**
 - Soldering, measuring with a multimeter, finding faulty components: found and repaired shorted components on two hard drives
-- Built a wired remote-control car from scratch (drive and steering mechanics) as my Class 12 physics project
+- Built a wired-control car from scratch (drive and steering mechanics) as my Class 12 physics project
 - Maintain and repair my own motorcycle
 
 ---
