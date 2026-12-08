@@ -21,11 +21,11 @@ Every app has its own repository. The newest APK is always on its **Releases** p
 
 | | App | What it does | Get it |
 |:--:|---|---|---|
-| 🇩🇪 | **[Lehre](https://github.com/RonEH148/Lehre)** | Offline German trainer (A1–C1): full course, endless generated practice, telc writing checks, daily plan with reminders | [![Download](https://img.shields.io/badge/Download-APK-1f8a4c?style=for-the-badge&logo=android&logoColor=white)](https://github.com/RonEH148/Lehre/releases/latest) |
-| 🎬 | **[Gamma Player](https://github.com/RonEH148/Gamma-Player)** | Video player for Android TV and tablet, based on Just Player | [![Download](https://img.shields.io/badge/Download-APK-1f8a4c?style=for-the-badge&logo=android&logoColor=white)](https://github.com/RonEH148/Gamma-Player/releases/latest) |
-| 📺 | **[Lumen](https://github.com/RonEH148/Lumen-Browser)** | Web browser for Android TV, based on TV Bro: ad and pop-up blocking, video player, error pages, dark mode | [![Download](https://img.shields.io/badge/Download-APK-1f8a4c?style=for-the-badge&logo=android&logoColor=white)](https://github.com/RonEH148/Lumen-Browser/releases/latest) |
-| 📱 | **[Wisp](https://github.com/RonEH148/Wisp-Browser)** | Lightweight, private phone browser: the phone version of Lumen | [![Download](https://img.shields.io/badge/Download-APK-1f8a4c?style=for-the-badge&logo=android&logoColor=white)](https://github.com/RonEH148/Wisp-Browser/releases/latest) |
-| ⌨️ | **[LeanKeyboard Plus](https://github.com/RonEH148/Leankeyboard-Plus)** | On-screen keyboard for Android TV with its own update channel | [![Download](https://img.shields.io/badge/Download-APK-1f8a4c?style=for-the-badge&logo=android&logoColor=white)](https://github.com/RonEH148/Leankeyboard-Plus/releases/latest) |
+| 🇩🇪 | **[Lehre](https://github.com/RonEH148/Lehre)** | Offline German trainer (A1–C1): full course, endless generated practice, telc writing checks, daily plan with reminders | **[⬇️ Download](https://github.com/RonEH148/Lehre/releases/latest)** |
+| 🎬 | **[Gamma Player](https://github.com/RonEH148/Gamma-Player)** | Video player for Android TV and tablet, based on Just Player | **[⬇️ Download](https://github.com/RonEH148/Gamma-Player/releases/latest)** |
+| 📺 | **[Lumen](https://github.com/RonEH148/Lumen-Browser)** | Web browser for Android TV, based on TV Bro: ad and pop-up blocking, video player, error pages, dark mode | **[⬇️ Download](https://github.com/RonEH148/Lumen-Browser/releases/latest)** |
+| 📱 | **[Wisp](https://github.com/RonEH148/Wisp-Browser)** | Lightweight, private phone browser: the phone version of Lumen | **[⬇️ Download](https://github.com/RonEH148/Wisp-Browser/releases/latest)** |
+| ⌨️ | **[LeanKeyboard Plus](https://github.com/RonEH148/Leankeyboard-Plus)** | On-screen keyboard for Android TV with its own update channel | **[⬇️ Download](https://github.com/RonEH148/Leankeyboard-Plus/releases/latest)** |
 
 All APKs are built and signed automatically with GitHub Actions.
 
